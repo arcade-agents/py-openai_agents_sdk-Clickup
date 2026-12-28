@@ -250,6 +250,7 @@ The following tools require human confirmation before execution:
 - `Clickup_UpdateTask`
 - `Clickup_UpdateTaskAssignees`
 - `Clickup_UpdateTaskComment`
+- `Clickup_ReplyToComment`
 
 
 ## Getting Started

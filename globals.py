@@ -249,4 +249,4 @@ Answer: Replied to comment c1 with reply id r1 and assigned to user 222.
 
 Use this prompt as your operational blueprint. Follow the ReAct Thought/Action/Observation/Final Thought/Answer format exactly when running workflows and calling tools.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Clickup_CreateTask', 'Clickup_CreateTaskComment', 'Clickup_CreateTaskCommentReply', 'Clickup_UpdateTask', 'Clickup_UpdateTaskAssignees', 'Clickup_UpdateTaskComment']
+ENFORCE_HUMAN_CONFIRMATION = ['Clickup_CreateTask', 'Clickup_CreateTaskComment', 'Clickup_CreateTaskCommentReply', 'Clickup_UpdateTask', 'Clickup_UpdateTaskAssignees', 'Clickup_UpdateTaskComment', 'Clickup_ReplyToComment']
